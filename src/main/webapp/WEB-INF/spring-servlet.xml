@@ -15,5 +15,14 @@
     <context:component-scan base-package="learning.spring.mvc" />
 
     <mvc:annotation-driven />
+    
+<bean name="viewResolver"
+      class="org.springframework.web.servlet.view.InternalResourceViewResolver">
+    <property name="prefix" value="/WEB-INF/views/" />
+    <property name="suffix" value=".jsp" />
+</bean>
+    
+
 
 </beans>
+

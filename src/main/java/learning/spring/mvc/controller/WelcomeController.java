@@ -8,13 +8,25 @@ public class WelcomeController {
 	
 
 	
-	@RequestMapping("/")
-	public String hello() {
+	@RequestMapping("/welcome")
+	public String greet() {
 		
-		System.out.println("hello method run");
-		return "index11.jsp";
+		System.out.println("Welcome method run");
+		return "welcome";
 	}
 	
+	@RequestMapping("/")
+	public String hello() {
+		System.out.println("Hello method run");
+		return "index11";
+	}
 	
-
+	@RequestMapping("/admin")
+	public String adminLogin() {
+		System.out.println("admin method run");
+		return "redirect:/welcome";
+	}
+	
 }
+
+
