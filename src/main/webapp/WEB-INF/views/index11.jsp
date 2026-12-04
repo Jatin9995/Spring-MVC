@@ -8,7 +8,7 @@
 </head>
 <body>
 
-<h1>THIS VIEW IS FOR MY HELLOW METHOD</h1>
+<h1>THIS VIEW IS FOR MY HELLO METHOD</h1>
 
 </body>
 </html> 
